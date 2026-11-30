@@ -1,0 +1,19 @@
+{
+  "name": "logiflow",
+  "version": "0.1.0",
+  "private": true,
+  "description": "LogiFlow last mile logistics management system college project.",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "seed": "npm run seed --prefix server",
+    "test": "npm test --prefix server",
+    "check": "node --check server/src/server.js && node --check server/src/app.js"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}
+
